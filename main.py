@@ -16,5 +16,5 @@ with sync_playwright() as p:
 
     print("Page Title:", title)
     logging.info(f"Title: {title}")
-    docker 
+    print("WORKING PERFECTLY!\n")
     # browser.close()
